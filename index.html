@@ -114,9 +114,21 @@ h3{font-family:var(--display);font-weight:500;letter-spacing:.02em}
   .quiz-feedback.correct {
     color: #7fba8a;
 }
-
+.quiz-option.correct,
+.quiz-option.selected.correct,
+.quiz-option[data-correct="true"] {
+    background: rgba(76, 175, 80, 0.18) !important;
+    border: 1px solid #4caf50 !important;
+    color: #7fba8a !important;
+}
 .quiz-feedback.incorrect {
     color: #c45b55;
+}
+.quiz-option.incorrect,
+.quiz-option.wrong {
+    background: rgba(168, 58, 46, 0.15) !important;
+    border: 1px solid #c45b55 !important;
+    color: #c45b55 !important;
 }
 .quiz-controls{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px}
 .source-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
